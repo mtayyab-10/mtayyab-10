@@ -83,7 +83,7 @@ I build scalable web applications, n8n automations and autonomous agents. Founde
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[TrueNorth](https://github.com/mtayyab-10/truenorth)** | Winner of Best Open-Source AI Project at Hacktoberfest Hack Day Faisalabad x Himmatkaar. <!-- edit: add what it does --> | `Add stack` |
+| **[TrueNorth](https://github.com/mtayyab-10/true-north)** | Winner of Best Open-Source AI Project at Hacktoberfest Hack Day Faisalabad x Himmatkaar. <!-- edit: add what it does --> | `Add stack` |
 | **[ChatAlmanac](https://github.com/mtayyab-10/chatalmanac)** | A fully private, browser-based WhatsApp chat analyzer. Deep insights, statistics and user comparisons with zero data leaving your device. | `TypeScript` |
 | **[AI EvidenceLens](https://github.com/mtayyab-10/evidencelens)** | Multimodal claim validation and decision brief generator. Open source. | `Python` `Streamlit` `Gemini` |
 | **[Zenclox](https://github.com/mtayyab-10/zenclox-app)** | Installable Pomodoro timer with zero dependencies: progress ring, five dark themes, ambient soundscapes and session analytics. | `JavaScript` `Web Audio` |
